@@ -1,4 +1,4 @@
-# AgamOS · Aqueous
+# AgamOS 1.0 · Aqueous
 
 AgamOS is an Android project based on LineageOS 24.0 (Android 17). This branch prepares the shared source and branding ahead of device selection.
 
@@ -7,7 +7,7 @@ AgamOS is an Android project based on LineageOS 24.0 (Android 17). This branch p
 In an Android development environment, initialize the source manifest with:
 
 ```sh
-repo init -u https://github.com/AgamOS-Project/android.git -b agam-24.0 --git-lfs
+repo init -u https://github.com/AgamOS-Project/android.git -b agam-1.0 --git-lfs
 ```
 
 The manifest redirects the vendor configuration, Settings, LineageParts, and Updater to AgamOS forks. Other projects follow the upstream LineageOS manifest. Upstream package names, product hooks, copyrights, and license notices are retained.
